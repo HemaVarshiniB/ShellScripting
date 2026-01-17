@@ -111,3 +111,54 @@ ls
 ./error_handle.sh
 vim error_handle.sh
 ./error_handle.sh
+ls
+./error_handle.sh
+vim error_handle.sh
+./error_handle.sh
+ls /etc/
+vim deploy_example.sh
+clear
+vim deploy_example.sh
+./deploy_example.sh
+chmod 755 deploy_example.sh
+./deploy_example.sh
+vim deploy_example.sh
+./deploy_example.sh
+vim deploy_example.sh
+./deploy_example.sh
+vim deploy_example.sh
+./deploy_example.sh
+vim deploy_example.sh
+./deploy_example.sh
+docker ps
+vim deploy_example.sh
+clear
+./deploy_example.sh
+docker ps
+docker ps -a
+vim deploy_example.sh
+./deploy_example.sh
+docker ps -a
+vim deploy_example.sh
+./deploy_example.sh
+docker ps -a
+docker ps
+vim deploy_example.sh
+./deploy_example.sh
+docker ps
+clear
+git status
+git init
+git commit -m "First commit"
+git add .
+git commit -m "First commit"
+git remote add origin https://github.com/HemaVarshiniB/ShellScripting.git
+[200~ubuntu@ip-172-31-29-5:~$ git status
+fatal: not a git repository (or any of the parent directories): .git
+ubuntu@ip-172-31-29-5:~$ git init
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+git push -u origin main
+git status
